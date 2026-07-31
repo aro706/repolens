@@ -1,0 +1,15 @@
+node_modules/
+repolens.db
+*.log
+
+.vscode/
+.idea/
+
+.env
+.env.*
+
+coverage/
+dist/
+build/
+
+npm-debug.log*
